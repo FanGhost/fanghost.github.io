@@ -44,7 +44,7 @@ Mechine Learning, Data Mining, Deep Learning and Recommender Systems.
 
 [OPERA Technical Report](http://fange.pro/files/2026OPERA_FULL.pdf)
 
-Ge Fan, Chenyi Wang, Sitong Lu, Xinran Fan, Kai Meng, Cong Luo, Xinao Wang , Huabin Chen, Shuyan Liu, Huiping Chu, Jialin Liu, et. al
+**Ge Fan**, Chenyi Wang, Sitong Lu, Xinran Fan, Kai Meng, Cong Luo, Xinao Wang , Huabin Chen, Shuyan Liu, Huiping Chu, Jialin Liu, et. al
 - Applied in a Taobao Recommender Systems.
 </div>
 </div>
