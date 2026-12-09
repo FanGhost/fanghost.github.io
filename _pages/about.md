@@ -49,8 +49,6 @@ Ge Fan, Chenyi Wang, Sitong Lu, Xinran Fan, Kai Meng, Cong Luo, Xinao Wang , Hua
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/skinAdvisor.jpg' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
   
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/URED.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
