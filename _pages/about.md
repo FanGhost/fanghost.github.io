@@ -30,6 +30,7 @@ Research Interests:
 Mechine Learning, Data Mining, Deep Learning and Recommender Systems.
 
 # 🔥 News
+
 - *2026.10*: &nbsp;🎉🎉 We have 2 papers accepted by AAAI 2027.
 - *2026.08*: &nbsp;🎉🎉 We have a paper accepted by CIKM 2026.
 - *2026.04*: &nbsp;🎉🎉 We have a paper accepted by SIGIR 2026.
@@ -38,6 +39,19 @@ Mechine Learning, Data Mining, Deep Learning and Recommender Systems.
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
 # 📝 Publications 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report</div><img src='images/OPERA.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[OPERA Technical Report](http://fange.pro/files/2026OPERA_FULL.pdf)
+
+Ge Fan, Chenyi Wang, Sitong Lu, Xinran Fan, Kai Meng, Cong Luo, Xinao Wang , Huabin Chen, Shuyan Liu, Huiping Chu, Jialin Liu, et. al
+- Applied in a Taobao Recommender Systems.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/skinAdvisor.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/URED.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
